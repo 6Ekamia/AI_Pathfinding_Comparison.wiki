@@ -20,4 +20,4 @@ In the context of AI and game programming, an agent is an entity / object that u
 
 - Consequently, in our tests we will use a green capsule with the relevant scripts attached, that will act as our Agent.
 
-## Courses
+## Obstacle Courses
