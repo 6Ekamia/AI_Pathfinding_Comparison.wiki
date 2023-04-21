@@ -7,5 +7,5 @@ Pathfinding algorithms have always been used in video games. A pathfinding algor
 
 ## Introducing The Algorithms
 ### A* Pathfinding
-A* pathfinding algorithm is a graph traversal algorithm that finds the shortest path between a starting node and a goal node in a weighted graph. The algorithm maintains a priority queue of nodes to be explored and evaluates each node based on a cost function and a heuristic function.
+A* pathfinding algorithm is a graph (set of nodes) traversal algorithm that finds the shortest path between a starting node and a goal node in a weighted graph. The algorithm maintains a priority queue of nodes to be explored and evaluates each node based on a cost function and a heuristic function.
 The cost function determines the cost of moving from one node to another and can be used to incorporate factors such as terrain difficulty or the presence of obstacles. The heuristic function estimates the distance between a node and the goal, which helps the algorithm prioritize exploring nodes that are closer to the goal.
