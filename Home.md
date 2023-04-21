@@ -30,13 +30,13 @@ In the context of AI and game programming, an agent is an entity / object that u
 This test will consist of 4 obstacle courses. A Short-Simple, Short-Complex, Long-Simple, Long-Complex. Short and Long referring to the course length, and Simple and Complex referring to the obstacle density. There are 3 different obstacle types with different shapes and sizes. The green capsule is our agent and starting point. The yellow sphere is the destination.
 
 ### Short-Simple
-- 30x30 units
+- 30 x 30 units
 - 14 obstacles
 
 ![ShortSimpleDemo](https://user-images.githubusercontent.com/94614431/233692938-e234ca0c-097c-4687-babb-ef2d1067e589.png)
 
 ### Short-Complex
-- 30x30 units
+- 30 x 30 units
 - 35 obstacles
 
 ![ShortComplexDemo](https://user-images.githubusercontent.com/94614431/233693194-ff4f005c-5049-4152-8377-b1cf0a4f5aaa.png)
@@ -48,7 +48,7 @@ This test will consist of 4 obstacle courses. A Short-Simple, Short-Complex, Lon
 ![LongSimpleDemo](https://user-images.githubusercontent.com/94614431/233693484-22d826f0-01ee-4c8d-b747-8888e35c8092.png)
 
 ### Long-Complex
-- 300x300 units
+- 300 x 300 units
 - 5700 obstacles
 
 ![LongComplexDemo](https://user-images.githubusercontent.com/94614431/233693669-e374c88d-228a-4ae5-b058-6ec010020166.png)
