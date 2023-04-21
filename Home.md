@@ -30,3 +30,7 @@ This test will consist of 4 obstacle courses. A Short-Simple, Short-Complex, Lon
 
 
 ![ShortSimpleDemo](https://user-images.githubusercontent.com/94614431/233692938-e234ca0c-097c-4687-babb-ef2d1067e589.png)
+
+### Short-Complex
+- 3x3 units
+- 35 obstacles
