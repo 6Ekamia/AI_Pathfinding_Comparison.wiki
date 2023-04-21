@@ -64,3 +64,8 @@ This test will consist of 4 obstacle courses. A Short-Simple, Short-Complex, Lon
 In order to gather the results, we need to record the time it takes for each Agent to calculate each path, as well as record any frame drops we might encounter during the calculation period. In order to record the time, I have modified the scripts to start a timer and the calculation of the path on the press of a button. When the Agent calculates it's path, the timer stops. For the calculation of fps drops, I will take the average fps before calculating the path and compare that number to the fps during the calculation period.
 
 ##  Result Analysis
+
+![Time](https://user-images.githubusercontent.com/94614431/233712805-21f6867e-47dd-41dc-a1bb-9cf7f967961f.png)
+
+![FPS](https://user-images.githubusercontent.com/94614431/233712818-33adaf41-7391-4706-a0f6-7243b7f1cbbb.png)
+
