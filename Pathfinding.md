@@ -7,7 +7,11 @@ Pathfinding algorithms have always been used in video games. A pathfinding algor
 
 Today, this is what we are exploring in Unity. We are going to put 2 of the most popular pathfinding algorithms head to head, in varying obstacle courses and test their performance. We are going to look at the time it takes for each algorithm to calculate the fastest path to complete each course, as well as the frame drop we might encounter, during the calculation period.
 
-The 2 algorithms we are comparing are Breadth-First Search (BFS) algorithm and Unity's NavMesh system which uses the famous A* Pathfinding algorithm. The parameters we are taking into account in this test are course length and obstacle density. The courses will be introduced later. Each algorithm we will use for this test, uses it's own different way to calculate the path, so they are likely not going to come up with the same path for each course. The point of this test is to compare the performance, not the efficiency of each path calculated.
+The 2 algorithms we are comparing are Breadth-First Search (BFS) algorithm and Unity's NavMesh system which uses the famous A* Pathfinding algorithm. The parameters we are taking into account in this test are course length and obstacle density. The courses will be introduced later. Each algorithm we will use for this test, uses it's own different way to calculate the path, so they are likely not going to come up with the same path for each course.
+
+### Evaluation Proposal
+Setup obstacle courses with different complexity and use NavMesh and a BFS algorithm to compare the time they take to calculate each path, as well measure any performance impact (fps).
+The point of this test is to compare the performance, not the efficiency of each path calculated.
 
 ## Introducing The Algorithms
 ### A* Pathfinding
