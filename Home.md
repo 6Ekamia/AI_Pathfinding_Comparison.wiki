@@ -9,3 +9,5 @@ Pathfinding algorithms have always been used in video games. A pathfinding algor
 ### A* Pathfinding
 A* pathfinding algorithm is a graph (set of nodes) traversal algorithm that finds the shortest path between a starting node and a goal node in a weighted graph. A weighted graph is the same set of nodes where each node has a weight or cost associated with it, representing factors such as distance, time, cost, etc). The algorithm maintains a priority queue of nodes to be explored and evaluates each node based on a cost function and a heuristic function.
 The cost function determines the cost of moving from one node to another and can be used to incorporate factors such as terrain difficulty or the presence of obstacles. The heuristic function estimates the distance between a node and the goal, which helps the algorithm prioritize exploring nodes that are closer to the goal.
+
+- In our test, we will use Unity's NavMesh system which is a combination of A* and funnel algorithm. The funnel algorithm simplifies the path by removing unnecessary corners.
