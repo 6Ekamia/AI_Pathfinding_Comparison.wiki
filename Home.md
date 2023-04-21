@@ -14,3 +14,7 @@ The cost function determines the cost of moving from one node to another and can
 
 ### Breadth-First Search (BFS)
 BFS is another graph traversal algorithm that explores all the nodes of a graph at a given depth level before moving to the next level. It starts from a given starting node and visits all the neighboring nodes at the same level before moving to the next level. In BFS, a queue is used to store the nodes that need to be explored. The algorithm starts by adding the starting node to the queue and marking it as visited. It then removes the first node from the queue and explores all of its unvisited neighbors, adding them to the queue and marking them as visited. The algorithm continues to remove nodes from the queue and explore their neighbors until all reachable nodes have been visited.
+
+### Agent
+In the context of AI and game programming, an agent is an entity / object that uses a pathfinding algorithm to navigate through an environment to achieve it's goal.
+-Consequently, in our tests we will use a green capsule with the relevant scripts attached that will act as our Agent.
