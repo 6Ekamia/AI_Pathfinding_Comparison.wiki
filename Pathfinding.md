@@ -70,12 +70,13 @@ In order to gather the results, we need to record the time it takes for each Age
 ![FPS](https://user-images.githubusercontent.com/94614431/233712818-33adaf41-7391-4706-a0f6-7243b7f1cbbb.png)
 
 
-It is not surprising that both Agents passed the Short courses with relative ease. They were both really close, both in calculation time and in performance impact. For both Short courses, the fps drop difference is only 1 frame, which is negligible. However, it is important to note the BFS's consistency in calculation time.
+It is not surprising that both Agents passed the Short courses with relative ease, with BFS barely performing better. They were both really close, both in calculation time and in performance impact. For both Short courses, the fps drop difference is only 1 frame, which is negligible. However, it is important to note the BFS's consistency in calculation time.
 
-When it comes to the Long courses, things take a turn. Both Agents seem to have struggled, each in a different way. It's extremely surprising though, that desipte the NavMesh Agent taking 20 times longer than the short courses to calculate the path, the BFS Agent took the exact same time as before. On the other hand, the NavMesh Agent had a consistent and relatively small fps drop, whilst the BFS Agent had an astonishing average fps drop of 53.
+When it comes to the Long courses, things take a turn. Both Agents seem to have struggled, each in a different way. It's extremely surprising though, that desipte the NavMesh Agent taking 20 times longer than the short courses to calculate the path, the BFS Agent took the exact same time as before. On the other hand, the NavMesh Agent had a consistent and relatively small FPS drop, whilst the BFS Agent had an astonishing average FPS drop of 53.
 
 It is interesting that both Agents seemed to have a harder time in the Long-Simple than in the Long-Complex. My thought on that is that due to the Long-Simple path's smaller number of obstacles, the number of nodes that needed to be checked increased, thus resulting in a harder course.
 
 ## Conclusion
 Both of the algorithms that we have compared are incredibly efficient. These tests were meant to give insight on which one is better for smaller scale navigation environments and which one for larger scale.
-In my opinion, 
+
+In my opinion, when it comes to smaller scale, even though the BFS algorithm barely performed better, I would choose NavMesh. This is because NavMesh is way easier to implement and Unity makes it incredibly simple to tweak it's settings. When it comes to large scale environments, it is personal preference on whether you want to give up FPS for faster calculation time or not. It also highly depends on the game. If you care more about performance, you should go with NavMesh, as the FPS drops on the Long courses are negligible compared to BFS. However, if you care about execution time and do not worry about FPS, then BFS is definitely the way to go.
