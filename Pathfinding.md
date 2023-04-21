@@ -75,3 +75,7 @@ It is not surprising that both Agents passed the Short courses with relative eas
 When it comes to the Long courses, things take a turn. Both Agents seem to have struggled, each in a different way. It's extremely surprising though, that desipte the NavMesh Agent taking 20 times longer than the short courses to calculate the path, the BFS Agent took the exact same time as before. On the other hand, the NavMesh Agent had a consistent and relatively small fps drop, whilst the BFS Agent had an astonishing average fps drop of 53.
 
 It is interesting that both Agents seemed to have a harder time in the Long-Simple than in the Long-Complex. My thought on that is that due to the Long-Simple path's smaller number of obstacles, the number of nodes that needed to be checked increased, thus resulting in a harder course.
+
+## Conclusion
+Both of the algorithms that we have compared are incredibly efficient. These tests were meant to give insight on which one is better for smaller scale navigation environments and which one for larger scale.
+In my opinion, 
