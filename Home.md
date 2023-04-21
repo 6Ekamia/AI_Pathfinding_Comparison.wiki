@@ -18,4 +18,4 @@ BFS is another graph traversal algorithm that explores all the nodes of a graph 
 ### Agent
 In the context of AI and game programming, an agent is an entity / object that uses a pathfinding algorithm to navigate through an environment to achieve it's goal.
 
-- Consequently, in our tests we will use a green capsule with the relevant scripts attached that will act as our Agent.
+- Consequently, in our tests we will use a green capsule with the relevant scripts attached, that will act as our Agent.
