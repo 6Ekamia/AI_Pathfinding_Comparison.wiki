@@ -36,9 +36,14 @@ This test will consist of 4 obstacle courses. A Short-Simple, Short-Complex, Lon
 
 ![ShortComplexDemo](https://user-images.githubusercontent.com/94614431/233693194-ff4f005c-5049-4152-8377-b1cf0a4f5aaa.png)
 
-
 ### Long-Simple
 - 30x30 units
 - 1800 obstacles
 
 ![LongSimpleDemo](https://user-images.githubusercontent.com/94614431/233693484-22d826f0-01ee-4c8d-b747-8888e35c8092.png)
+
+### Long-Complex
+- 30x30 units
+- 5700 obstacles
+
+![LongComplexDemo](https://user-images.githubusercontent.com/94614431/233693669-e374c88d-228a-4ae5-b058-6ec010020166.png)
