@@ -1,3 +1,3 @@
 # AI Pathfinding Comparison - Unity
 
-![Intro](https://user-images.githubusercontent.com/94614431/233682206-6cf25573-935c-46f8-a9b6-81a126acee19.png)
+![Intro](https://user-images.githubusercontent.com/94614431/233682412-474b4952-8198-4531-80f5-1d9c6bd84aaf.png)
