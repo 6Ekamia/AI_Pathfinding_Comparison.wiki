@@ -22,7 +22,7 @@ In the context of AI and game programming, an agent is an entity / object that u
 
 ## Obstacle Courses
 
-This test will consist of 4 obstacle courses. A Short-Simple, Short-Complex, Long-Simple, Long-Complex. Short and Long referring to the course length, and Simple and Complex referring to the obstacle density. There are 3 different obstacle types with different shapes and sizes. 
+This test will consist of 4 obstacle courses. A Short-Simple, Short-Complex, Long-Simple, Long-Complex. Short and Long referring to the course length, and Simple and Complex referring to the obstacle density. There are 3 different obstacle types with different shapes and sizes. The green capsule is our agent and starting point. The yellow sphere is the destination.
 
 ### Short-Simple
 - 3x3 units
