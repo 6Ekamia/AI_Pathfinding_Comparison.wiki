@@ -3,7 +3,7 @@
 ![Intro](https://user-images.githubusercontent.com/94614431/233682412-474b4952-8198-4531-80f5-1d9c6bd84aaf.png)
 
 ## Description
-Pathfinding algorithms have always been used in video games. A pathfinding algorithm is a method used to find the shortest or most efficient path between two points in a graph, network or in our case, an obstacle course! Throughout the years, more and more complex algorithms have been developed, each with it's own pros and cons. Today, this is what we are exploring. We are going to put 2 of the most popular pathfinding algorithms head to head, in varying obstacle courses and test their performance. We are going to look at the time it takes for each algorithm to calculate the fastest path for each course, as well as the frame drop we might encounter, during the calculation period. The 2 algorithms we are comparing are A* Pathfinding, and a Breadth-First Search (BFS) algorithm. The courses will be introduced later.
+Pathfinding algorithms have always been used in video games. A pathfinding algorithm is a method used to find the shortest or most efficient path between two points in a graph, network or in our case, an obstacle course! Throughout the years, more and more complex algorithms have been developed, each with it's own pros and cons. Today, this is what we are exploring. We are going to put 2 of the most popular pathfinding algorithms head to head, in varying obstacle courses and test their performance. We are going to look at the time it takes for each algorithm to calculate the fastest path for each course, as well as the frame drop we might encounter, during the calculation period. The 2 algorithms we are comparing are A* Pathfinding, and a Breadth-First Search (BFS) algorithm. The parameters we are taking into account in this test are course length and obstacle density. The courses will be introduced later.
 
 ## Introducing The Algorithms
 ### A* Pathfinding
@@ -21,3 +21,5 @@ In the context of AI and game programming, an agent is an entity / object that u
 - Consequently, in our tests we will use a green capsule with the relevant scripts attached, that will act as our Agent.
 
 ## Obstacle Courses
+
+The parameters we will use for this test will
