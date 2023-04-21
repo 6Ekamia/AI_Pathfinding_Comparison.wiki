@@ -11,3 +11,5 @@ A* pathfinding algorithm is a graph (set of nodes) traversal algorithm that find
 The cost function determines the cost of moving from one node to another and can be used to incorporate factors such as terrain difficulty or the presence of obstacles. The heuristic function estimates the distance between a node and the goal, which helps the algorithm prioritize exploring nodes that are closer to the goal.
 
 - In our test, we will use Unity's NavMesh system which is a combination of A* and funnel algorithm. The funnel algorithm simplifies the path by removing unnecessary corners.
+
+### Breadth-First Search (BFS)
