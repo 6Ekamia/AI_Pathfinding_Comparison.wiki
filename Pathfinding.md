@@ -55,6 +55,6 @@ This test will consist of 4 obstacle courses. A Short-Simple, Short-Complex, Lon
 
 
 ## Conducting The Tests
-For simplicity, from now on I will use the term "Agent" in order to describe an algorithm's behavior.
+(For simplicity, from now on I will use the term "Agent" in order to describe an algorithm's behavior.)
 
 The tests involve recording the time it takes for each Agent to calculate the quickest path, as well as recording the fps and fps drops we might encounter during that period. In order to record the time, I have modified the scripts to start a timer and the calculation of the path on the press of a button. When the Agent calculates it's path, the timer stops. For the calculation of fps drops, I will take the average fps before calculating the path and compare that number to the fps during the calculation period.
