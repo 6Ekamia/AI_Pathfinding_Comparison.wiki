@@ -72,7 +72,7 @@ In order to gather the results, we need to record the time it takes for each Age
 
 It is not surprising that both Agents passed the Short courses with relative ease, with BFS performing just barely better. They were both really close, both in calculation time and in performance impact. For both Short courses, the FPS drop difference is only 1 frame, which is negligible. However, it is important to note the BFS's consistency in calculation time.
 
-When it comes to the Long courses, things take a turn. Both Agents seem to have struggled, each in a different way. It's extremely surprising though, that desipte the NavMesh Agent taking 20 times longer than to calculate the path, than the time it took to calculate the Short courses, the BFS Agent took the exact same time as before. On the other hand, the NavMesh Agent had a consistent and relatively small FPS drop, whilst the BFS Agent had an astonishing average FPS drop of 53.
+When it comes to the Long courses, things take a turn. Both Agents seem to have struggled, each in a different way. It's extremely surprising though, that desipte the NavMesh Agent taking 20 times longer to calculate the path, than the time it took to calculate the Short courses, the BFS Agent took the exact same time as before. On the other hand, the NavMesh Agent had a consistent and relatively small FPS drop, whilst the BFS Agent had an astonishing average FPS drop of 53.
 
 It is interesting that both Agents seemed to have a harder time in the Long-Simple than in the Long-Complex. My thought on that is that due to the Long-Simple path's smaller number of obstacles, the number of nodes that needed to be checked increased, thus resulting in a harder course.
 
