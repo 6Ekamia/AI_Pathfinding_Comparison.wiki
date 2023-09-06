@@ -86,6 +86,11 @@ In order to get more accurate results, I am going to conduct another round of te
 
 ![FPS2](https://github.com/6Ekamia/AI_Pathfinding_Comparison/assets/94614431/774e6f89-f147-4d0d-aaab-f8bd8806ff7b)
 
+
+It seems like in the short courses both agents performed pretty much the same as they did in the first run of tests. However, on the long courses, the BFS agent seems to have slowed down when it comes to calculation time, while still presenting a huge frame drop, especially on the Long Simple course.
+
+Even though it is clear that the NavMesh agent suffered a bit more from FPS drops, it performed way better in the Long courses than it did previously.
+
 ## Conclusion
 Both of the algorithms that we have compared are incredibly efficient. It should be mentioned that even though the paths they took were not identical, they were all very close to each other with minor differences which are negligible when it comes to navigating the fastest path. These tests were meant to give insight on which one is better for smaller scale navigation environments and which one for larger scale.
 
