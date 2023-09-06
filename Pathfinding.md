@@ -78,6 +78,8 @@ It is interesting that both Agents seemed to have a harder time in the Long-Simp
 
 In order to get more accurate results, I am going to conduct another round of tests. However, the Agents will now start in the middle of each course. This way, we can see whether the pathfinding methods benefit from this, due to their nature of finding the path, or even have drawbacks.
 
+![Middle Picture](https://github.com/6Ekamia/AI_Pathfinding_Comparison/assets/94614431/200d3b9e-f191-42b1-a3ab-1483628ea5de)
+
 ## Test 2 Result Analysis
 
 ## Conclusion
