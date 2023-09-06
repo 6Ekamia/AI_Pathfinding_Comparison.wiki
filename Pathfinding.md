@@ -76,6 +76,8 @@ When it comes to the Long courses, things take a turn. Both Agents seem to have 
 
 It is interesting that both Agents seemed to have a harder time in the Long-Simple than in the Long-Complex. My thought on that is that due to the Long-Simple path's smaller number of obstacles, the number of nodes that needed to be checked increased, thus resulting in a harder course.
 
+In order to get more accurate results, I am going to conduct another round of tests. However, the Agents will now start in the middle of each course. This way, we can see whether the pathfinding methods benefit from this, due to their nature of finding the path, or even have drawbacks.
+
 ## Conclusion
 Both of the algorithms that we have compared are incredibly efficient. It should be mentioned that even though the paths they took were not identical, they were all very close to each other with minor differences which are negligible when it comes to navigating the fastest path. These tests were meant to give insight on which one is better for smaller scale navigation environments and which one for larger scale.
 
